@@ -10,7 +10,7 @@ A browser-based air traffic control game where you take over the tower and keep 
 
 I knew next to nothing about air traffic control when I started. Learning how it worked and deciding how to turn it into a game was half the fun.
 
-🚧 Demo coming soon
+[Try AIRPORT 24H](https://airport-24h.vercel.app)
 
 ### Gesture Lab
 
