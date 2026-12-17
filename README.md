@@ -20,10 +20,6 @@ Turns out a webcam makes a pretty good controller.
 
 [Try Gesture Lab](https://gesture-lab-zeta.vercel.app/)
 
-## Get in touch
-
-[reemrev21@gmail.com](mailto:reemrev21@gmail.com)
-
 ### Arts District
 
 A 3D art district you can walk through in your browser. Wander down the street, step into a gallery, and see what’s inside.
@@ -31,3 +27,8 @@ A 3D art district you can walk through in your browser. Wander down the street, 
 I wanted to see if visiting art online could feel a little like stumbling across a gallery on a walk.
 
 [Explore Arts District](https://arts-district.vercel.app/)
+
+## Get in touch
+
+[reemrev21@gmail.com](mailto:reemrev21@gmail.com)
+
